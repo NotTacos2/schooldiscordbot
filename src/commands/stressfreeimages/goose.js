@@ -5,7 +5,7 @@ const neko = new client();
 module.exports = {
     data: new SlashCommandBuilder().setName("goose").setDescription("replies with random goose image! (stress free)"),
     async execute(interaction) {
-        let owo = await neko.meow();
+        let owo = await neko.goose();
         const goose = new EmbedBuilder()
             .setTitle("A goose image")
             .setImage(owo.url)
